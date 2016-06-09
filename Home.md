@@ -1,4 +1,4 @@
 # Inkscape
-Vous trouverez ici une courte présentation (en Français) à propos du logiciel Inkscape et de son utilisation en vue de la préparation de fichier pour une Découpeuse Laser Trotec.
+Vous trouverez [ici](https://github.com/romainGuiet/Inkscape/tree/master/Presentation)une courte présentation (en Français) à propos du logiciel [Inkscape ](https://inkscape.org/fr/)et de son utilisation en vue de la préparation de fichier pour une Découpeuse Laser Trotec avec une palette de couleurs dédiée.
 
 
